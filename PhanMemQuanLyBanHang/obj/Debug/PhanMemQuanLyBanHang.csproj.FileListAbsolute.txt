@@ -1,0 +1,157 @@
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.exe.config
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.exe
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\FontAwesome.Sharp.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\Microsoft.ReportViewer.WebForms.xml
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.AssemblyReference.cache
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.SuggestedBindingRedirects.cache
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.ResolveComReference.cache
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.Form1.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MainControl.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.BanHang.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.BanHangTT.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartMoney.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartSLSP.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartSPHet.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.Dashboard.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.donhang.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.DonViSP.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.HoaDonChiTiet.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.LoaiSP.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.Setting.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.tonkho.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.sanpham.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.Properties.Resources.resources
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.GenerateResource.cache
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.CopyComplete
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn-2.exe
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\obj\Debug\DoAn-2.pdb
+D:\CÔNG NGHỆ PHẦN MỀM\ĐỒ ÁN MÔN HỌC\Phần mềm bán hàng đa chức năng\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.pdb
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.exe.config
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.exe
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.pdb
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\FontAwesome.Sharp.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\Microsoft.ReportViewer.WebForms.xml
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.AssemblyReference.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.SuggestedBindingRedirects.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.ResolveComReference.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.Form1.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MainControl.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.BanHang.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.BanHangTT.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartMoney.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartSLSP.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartSPHet.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.Dashboard.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.donhang.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.DonViSP.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.HoaDonChiTiet.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.LoaiSP.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.Setting.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.tonkho.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.sanpham.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.Properties.Resources.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.GenerateResource.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.CopyComplete
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn-2.exe
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn-2.pdb
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.FormTrangChu.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\Interop.WMPLib.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\bin\Debug\AxInterop.WMPLib.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\Interop.WMPLib.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\THAM KHẢO LTW\PhanMemQuanLyBanHang\obj\Debug\AxInterop.WMPLib.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.exe.config
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.exe
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\DoAn-2.pdb
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\FontAwesome.Sharp.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\Microsoft.ReportViewer.WebForms.xml
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\Interop.WMPLib.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\bin\Debug\AxInterop.WMPLib.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.AssemblyReference.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.SuggestedBindingRedirects.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\Interop.WMPLib.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\AxInterop.WMPLib.dll
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.ResolveComReference.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.Form1.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.FormTrangChu.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MainControl.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.BanHang.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.BanHangTT.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartMoney.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartSLSP.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.ChartSPHet.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.Dashboard.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.donhang.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.DonViSP.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.HoaDonChiTiet.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.LoaiSP.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.Setting.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.tonkho.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.MenuTab.sanpham.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn_2.Properties.Resources.resources
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.GenerateResource.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\PhanMemQuanLyBanHang.csproj.CopyComplete
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn-2.exe
+D:\LẬP TRÌNH TRÊN WINDOWS\ĐỒ ÁN MÔN HỌC LẬP TRÌNH TRÊN WINDOWS\PhanMemQuanLyBanHang\obj\Debug\DoAn-2.pdb
