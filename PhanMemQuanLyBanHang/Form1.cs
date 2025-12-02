@@ -10,7 +10,7 @@ using System.Windows.Forms;
 using System.Data.SqlClient;
 using System.IO;
 
-
+//
 namespace DoAn_2
 {
     public partial class Form1 : Form
